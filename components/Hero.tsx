@@ -24,7 +24,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative pt-28 pb-16 sm:pt-32 sm:pb-24 lg:pt-40 lg:pb-32 overflow-hidden"
+      className="relative pt-24 pb-10 sm:pt-28 sm:pb-14 lg:pt-32 lg:pb-16 overflow-hidden"
     >
       <div aria-hidden className="absolute inset-0 bg-grid opacity-60" />
       <div
@@ -39,7 +39,7 @@ export function Hero() {
             initial={{ opacity: 0, x: -10 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.05, duration: 0.5 }}
-            className="inline-flex items-center gap-2 mb-6 sm:mb-8 text-xs sm:text-sm font-semibold uppercase tracking-[0.18em]"
+            className="inline-flex items-center gap-2 mb-4 sm:mb-5 text-xs sm:text-sm font-semibold uppercase tracking-[0.18em]"
           >
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-bolt opacity-75" />
@@ -48,7 +48,7 @@ export function Hero() {
             <span className="text-ash">On call right now. Winnipeg, 24/7.</span>
           </motion.div>
 
-          <h1 className="font-display text-[clamp(3rem,8.5vw,7rem)] uppercase">
+          <h1 className="font-display text-[clamp(2.4rem,5.5vw,5rem)] leading-[0.92] uppercase">
             <motion.span
               custom={0}
               initial="hidden"
@@ -68,7 +68,7 @@ export function Hero() {
               <span className="relative inline-block">
                 <span
                   aria-hidden
-                  className="absolute inset-x-[-0.08em] inset-y-[0.12em] bg-bolt -z-0 -skew-y-2"
+                  className="absolute inset-x-[-0.08em] inset-y-[0.08em] bg-bolt -z-0"
                 />
                 <span className="relative z-10">won&apos;t&nbsp;wait,</span>
               </span>
@@ -88,7 +88,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, type: "spring", stiffness: 120, damping: 20 }}
-            className="mt-8 max-w-xl text-base sm:text-lg text-ash leading-relaxed"
+            className="mt-6 max-w-xl text-base sm:text-lg text-ash leading-relaxed"
           >
             {site.subline}
           </motion.p>
@@ -97,7 +97,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.75, type: "spring", stiffness: 120, damping: 20 }}
-            className="mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4"
+            className="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4"
           >
             <a
               href={site.phoneHref}
@@ -119,7 +119,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.95, duration: 0.5 }}
-            className="mt-10 grid grid-cols-3 max-w-md gap-4 sm:gap-6 border-t border-line pt-6"
+            className="mt-8 grid grid-cols-3 max-w-md gap-4 sm:gap-6 border-t border-line pt-5"
           >
             {[
               { k: "12", l: "Years" },
@@ -139,7 +139,7 @@ export function Hero() {
         </div>
 
         {/* RIGHT: bold geometric mark */}
-        <div className="lg:col-span-5 xl:col-span-5 relative h-[320px] sm:h-[460px] lg:h-[560px]">
+        <div className="lg:col-span-5 xl:col-span-5 relative h-[260px] sm:h-[380px] lg:h-[440px]">
           <motion.div
             aria-hidden
             initial={{ opacity: 0, scale: 0.9, rotate: -8 }}
@@ -193,7 +193,7 @@ function HeroMark() {
   return (
     <svg
       viewBox="0 0 400 500"
-      className="w-[280px] sm:w-[380px] lg:w-[460px] h-auto"
+      className="w-[220px] sm:w-[310px] lg:w-[380px] h-auto"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >

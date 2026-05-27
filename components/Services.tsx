@@ -2,12 +2,12 @@
 
 import { motion } from "framer-motion";
 import {
-  Droplets,
+  Siren,
   Wrench,
   Flame,
   ShowerHead,
   Waves,
-  Search,
+  ScanSearch,
   Thermometer,
   ArrowUpRight,
 } from "lucide-react";
@@ -15,20 +15,20 @@ import { site, type Service } from "@/config/site";
 import { Reveal, StaggerGroup, childRise } from "./Reveal";
 
 const iconMap = {
-  Droplets,
+  Siren,
   Wrench,
   Flame,
   ShowerHead,
   Waves,
-  Search,
+  ScanSearch,
   Thermometer,
 } as const;
 
 export function Services() {
   return (
-    <section id="services" className="relative py-20 sm:py-28 lg:py-32 bg-paper">
+    <section id="services" className="relative pt-12 sm:pt-16 lg:pt-20 pb-20 sm:pb-24 lg:pb-28 bg-paper">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12 sm:mb-16">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-10 sm:mb-12">
           <Reveal as="div" className="lg:col-span-7">
             <span className="text-xs uppercase tracking-[0.2em] text-ash font-semibold">
               01 / Services

@@ -4,12 +4,12 @@ export type Service = {
   title: string;
   desc: string;
   icon:
-    | "Droplets"
+    | "Siren"
     | "Wrench"
     | "Flame"
     | "ShowerHead"
     | "Waves"
-    | "Search"
+    | "ScanSearch"
     | "Thermometer";
 };
 
@@ -56,7 +56,7 @@ export const site = {
     {
       title: "Emergency Plumbing",
       desc: "Burst pipes, no water, no hot water. We pick up the phone day or night.",
-      icon: "Droplets",
+      icon: "Siren",
     },
     {
       title: "Drain & Sewer Cleaning",
@@ -71,7 +71,7 @@ export const site = {
     {
       title: "Leak Detection & Repair",
       desc: "Hidden leaks found without tearing up your walls or floors.",
-      icon: "Search",
+      icon: "ScanSearch",
     },
     {
       title: "Sump Pumps & Flooding",
